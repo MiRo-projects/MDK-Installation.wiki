@@ -1,4 +1,4 @@
-If you have access to a MiRo robot then you can run code on the robot hardware from any platform instead of using Gazebo. This will require using PyCharm Professional, which you are able to [download for free](https://www.jetbrains.com/community/education/#students) as a University student.
+If you have access to a MiRo robot then you can run code on the robot hardware from any platform instead of using Gazebo. This requires PyCharm Professional, which you are able to [download for free](https://www.jetbrains.com/community/education/#students) as a University student.
 
 # Configure remote interpreter
 
