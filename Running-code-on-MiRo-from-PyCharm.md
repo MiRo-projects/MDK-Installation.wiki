@@ -4,8 +4,8 @@ If you have access to a MiRo robot then you can run code on the robot hardware f
 
 First, you'll need to add the MiRo as a remote interpreter so that your code will execute on the robot instead of your computer.
 
-1. Preferences → Project → Project Interpreter
-2. Project Interpreter → Show all… → +
+1. From Preferences, go to Project → Project Interpreter
+2. In the Project Interpreter window, select Show all… and add a new interpreter
 3. Choose 'SSH Interpreter' and enter the IP address and username ('miro') of the MiRo robot. Hit 'Next', enter the password (also 'miro'), and leave other options as default.
 
 ![pycharm_add-interpreter](https://github.com/MiRo-projects/MDK-Installation/blob/master/images/pycharm_add-interpreter.png)
