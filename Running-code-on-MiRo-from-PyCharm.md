@@ -20,15 +20,15 @@ Alternatively, if this proves to be an annoyance you can set it to 'Never' and u
 
 # Run configurations
 
-To set the parameters for running your code, press the 'Add Configuration' button near the top-right of the PyCharm window, or 'Edit Configurations…' from the dropdown if you've set up previous run configurations.
-
-Under Templates, select Python and click the 'Browse' button at the right of the 'Environment variables' text box to set up the variables to be used in all run configurations. Copy all the variables from [this page](https://github.com/MiRo-projects/MDK-Installation/wiki/Environment-variables) and paste them into the top half of the window with the button that looks like a clipboard.
-
+Finally, you'll need to set the parameters for running your code.
+1. Press the 'Add Configuration' button near the top-right of the PyCharm window, or 'Edit Configurations…' from the dropdown if you've set up previous run configurations.
+2. Under Templates, select Python and click the 'Browse' button at the right of the 'Environment variables' text box to set up the variables to be used in all run configurations. Copy all the variables from [this page](https://github.com/MiRo-projects/MDK-Installation/wiki/Environment-variables) and paste them into the top half of the window with the button that looks like a clipboard.
 ![pycharm_variables](https://github.com/MiRo-projects/MDK-Installation/blob/master/images/pycharm_variables.png)
-
 **Note that you will have to update `MIRO_STATIC_IP`, `MIRO_ROBOT_NAME`, and `ROS_IP` according to your specific robot and network settings.** You should be able to find these using the [Android MiRoAPP](http://labs.consequentialrobotics.com/miro-e/software/), and MiRo should also announce its IP address upon booting up. Also make sure that 'Python interpreter' is set to use the remote interpreter you just configured.
 
-Now add a new Python configuration, and it should inherit the default settings you just set up. Set 'Script path' to point to the code you want to run on MiRo, and click 'OK' to exit the window. Running this configuration should now run your code directly on the robot.
+3. Add a new Python configuration, and it should inherit the default settings you just set up. Set 'Script path' to point to the code you want to run on MiRo, and click 'OK' to exit the window.
+
+Running this configuration should now run your code directly on the robot.
 
 ## Create a compound configuration (Demo code only)
 
