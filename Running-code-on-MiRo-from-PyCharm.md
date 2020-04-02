@@ -22,7 +22,7 @@ Alternatively, if this proves to be an annoyance you can set it to 'Never' and u
 
 To set the parameters for running your code, press the 'Add Configuration' button near the top-right of the PyCharm window, or 'Edit Configurations…' from the dropdown if you've set up previous run configurations.
 
-Under Templates, select Python and click the 'Browse' button at the right of the 'Environment variables' text box to set up the variables to be used in all run configurations. Copy all the variables from [this section](https://github.com/MiRo-projects/MDK-Installation#environment-variables) and paste them into the top half of the window with the button that looks like a clipboard.
+Under Templates, select Python and click the 'Browse' button at the right of the 'Environment variables' text box to set up the variables to be used in all run configurations. Copy all the variables from [this page](https://github.com/MiRo-projects/MDK-Installation/wiki/Environment-variables) and paste them into the top half of the window with the button that looks like a clipboard.
 
 ![pycharm_variables](README.assets/pycharm_variables.png)
 
