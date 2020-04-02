@@ -6,7 +6,7 @@ First, you'll need to add the MiRo as a remote interpreter so that your code wil
 
 1. Preferences → Project → Project Interpreter
 2. Project Interpreter → Show all… → +
-3. Choose 'SSH Interpreter' and enter the IP address and username ('miro') of the MiRo robot. Next, enter the password (also 'miro'), and leave other options as default.
+3. Choose 'SSH Interpreter' and enter the IP address and username ('miro') of the MiRo robot. Hit 'Next', enter the password (also 'miro'), and leave other options as default.
 
 ![pycharm_add-interpreter](https://github.com/MiRo-projects/MDK-Installation/blob/master/images/pycharm_add-interpreter.png)
 
